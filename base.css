@@ -1,0 +1,118 @@
+/**
+ * @name r2t6v2 Base
+ * @author r2t6 (Discord)
+ * @version 1.0.0
+ * @description Lightweight dark foundation for r2t6v2 theme
+*/
+
+/* ================= ROOT VARIABLES ================= */
+:root {
+    --bg-main: #121212;
+    --bg-sidebar: #0d0d0d;
+    --bg-dm: #1a1a1a;
+    --bg-chat: #141414;
+    --text-main: #e6e6e6;
+    --text-muted: #9a9a9a;
+    --accent: 160,160,160;
+    --accent-alt: 90,90,90;
+
+    --avatar-size: 34px;
+    --border-radius: 8px;
+    --scrollbar-width: 6px;
+    --hover-opacity: 0.05;
+    --transition-speed: 0.15s;
+}
+
+/* ================= GLOBAL ================= */
+body, html {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* ================= SCROLLBARS ================= */
+::-webkit-scrollbar {
+    width: var(--scrollbar-width);
+}
+::-webkit-scrollbar-track {
+    background: var(--bg-sidebar);
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(var(--accent),0.6);
+    border-radius: 6px;
+}
+
+/* ================= SERVER LIST ================= */
+.wrapper-1_HaEi { background: var(--bg-sidebar); }
+.listItem-3SmSlK {
+    border-radius: var(--border-radius);
+    margin: 2px 0;
+}
+.listItem-3SmSlK:hover {
+    background: rgba(255,255,255,var(--hover-opacity));
+}
+
+/* ================= DM LIST ================= */
+.privateChannels-oVe7HL {
+    background: var(--bg-dm);
+    border-radius: var(--border-radius);
+    padding: 4px;
+}
+.channel-1Shao0 {
+    border-radius: var(--border-radius);
+    margin: 2px 6px;
+    padding: 6px;
+}
+.channel-1Shao0:hover {
+    background: rgba(255,255,255,var(--hover-opacity));
+}
+.selected-1-Z6gm {
+    background: rgba(255,255,255,0.08) !important;
+}
+
+/* ================= CHANNEL LIST ================= */
+.containerDefault-YUSmu3 {
+    border-radius: var(--border-radius);
+    margin: 1px 6px;
+    padding: 2px 6px;
+}
+.containerDefault-YUSmu3:hover {
+    background: rgba(255,255,255,var(--hover-opacity));
+}
+.modeSelected-3DmyhH {
+    background: rgba(255,255,255,0.07) !important;
+}
+
+/* ================= CHAT ================= */
+.chatContent-3KubbW {
+    background: var(--bg-chat);
+    padding: 10px;
+    border-radius: var(--border-radius);
+}
+.message-2CShn3 {
+    border-radius: var(--border-radius);
+    padding: 6px;
+}
+.message-2CShn3:hover {
+    background: rgba(255,255,255,0.02);
+}
+
+/* ================= INPUT BOX ================= */
+.form-3gdLxP {
+    background: var(--bg-dm);
+    border-radius: var(--border-radius);
+    padding: 8px;
+}
+
+/* ================= BUTTONS ================= */
+button {
+    background: var(--bg-dm);
+    color: var(--text-main);
+    border: none;
+    border-radius: var(--border-radius);
+    padding: 6px 12px;
+    cursor: pointer;
+}
+button:hover {
+    background: rgba(255,255,255,var(--hover-opacity));
+}
